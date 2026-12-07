@@ -2,7 +2,7 @@
 title: "Ella Armstrong Cave"
 layout: preserve
 permalink: /preserves/ella-armstrong/
-manager: "Erik Nieman"
+manager: "Antje Nieman"
 email: "ella_armstrong@necaveconservancy.org"
 managementPlanPath: "/preserves/ella-armstrong/management_plan.pdf"
 mapPath: "/preserves/ella-armstrong/map.pdf"
